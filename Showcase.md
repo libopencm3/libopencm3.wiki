@@ -15,7 +15,7 @@ Author: [Daniel Thompson](http://redfelineninja.org.uk/daniel/)
 
 # Bootloaders, programmers and development tools #
 
-## Black magic probe ##
+## Black Magic Probe ##
 <img src="images/bmpm_v2_1a.jpg" alt="Black Magic Probe V2.1a" width="150px" align="right"/>
 
 The Black Magic Probe is a modern, in-application debugging tool for embedded microprocessors. It allows you see what is going on 'inside' an application running on an embedded microprocessor while it executes. It currently supports the STM32, LM3S and LPC11xx families of ARM Cortex-M based microcontrollers. The hardware design and firmware source code are available under open-source licenses.
