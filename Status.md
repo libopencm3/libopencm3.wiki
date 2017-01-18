@@ -1,4 +1,3 @@
-# Status #
 In general, look at the directory structure of lib/xxxx to see what parts are available. In general, all core Cortex M0, M0+, M3 and M4/M4F features are fully supported, the differences are only in the peripherals.
 
 # ST STM32 #
