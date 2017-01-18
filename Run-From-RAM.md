@@ -4,7 +4,7 @@ This article shows you how to boot the STM32F4Discovery from the embedded SRAM u
 # Board Configuration #
 By default, the STM32F4 boots from flash, so you would need to indicate to the board that it should boot from the internal SRAM instead. To do so, both **BOOT0** and **BOOT1** pins must be pulled high. This can be done by desoldering SB19 and placing a jumper across **BOOT0** and **VDD**, however there are other ways of doing this- refer to the datasheet for more information on setting boot configurations.
 
-== Code Placement ==
+# Code Placement #
 Since the STM32F4 maps the internal SRAM to address 0x20000000, when booting from SRAM your code should start at that location. But by default libopencm3, places your code at 0x08000000 (in flash), so you would need to adjust the memory regions.
 Open the linker script "../libopencm3/lib/stm32/f4/stm32f405x6.ld" - you should see the following lines of code:
 
