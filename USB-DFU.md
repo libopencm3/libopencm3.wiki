@@ -1,6 +1,6 @@
 # Description #
 
-*TODO: add dfu picture here*
+<img src="images/USB_DFU.png" alt="USB DFU" width="150px" align="right"/>
 
 USB DFU is a DFU based bootloader written by Gareth McMullin. It is a simple bootloader, which normally jumps directly to the main firmware but can switch to an upgrade mode if the system is reset with a specific button held down. It is best tested on the STM32F1 series of microcontrollers.
 
