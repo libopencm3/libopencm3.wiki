@@ -71,6 +71,14 @@ http://open-bldc.org/wiki/Open-BLDC
 
 Author: [Piotr Esden-Tempski](http://esden.net/)
 
+## OpenDPS ##
+
+OpenDPS is a firmware replacement for the DPS5005 (and friends) that has the same functionality, has a less cluttered user interface and is remote controllable via wifi (ESP8266) or via a serial port.
+
+https://github.com/kanflo/opendps/
+
+Author: [Johan Kanflo](https://johan.kanflo.com/)
+
 # UAVs #
 
 ## Paparazzi UAV ##
