@@ -17,9 +17,9 @@ It should be trivial to adapt to other development boards based on STM32F1 micro
 USB DFU builds and installs just like all other libopencm3 examples:
 
 * `cd libopencm3-examples`
-* `make`
+* `make -j`
 * Edit `examples/stm32/f1/Makefile.include` if needed to support your programmer
-* `make -C examples/stm32/f1/stm32-h103/usb_dfu/ flash`
+* `make -j -C examples/stm32/f1/stm32-h103/usb_dfu/ flash`
 
 Note: On GNU/Linux if you have not configured udev to support your 
 programmer by setting correct file permissions when it is hotpluged 
