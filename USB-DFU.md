@@ -49,8 +49,9 @@ Note: USB DFU is an example program and is therefore affected by the change we h
 dfu_util (available from http://dfu-util.gnumonks.org/ ) supports the bootloader out of the box. It is also available through the package manager in most GNU/Linux distributions.
 
 To upload the button example for the Olimex STM32-H103:
-
-* `make -C examples/stm32/f1/stm32-h103/button/button.bin`
+* `cd libopencm3-examples`
+* `make -j`
+* `make -C examples/stm32/f1/stm32-h103/button/`
 * `dfu-util -a 0 -d 0483:df11 -s 0x08002000:leave -D examples/stm32/f1/stm32-h103/button/button.bin`
 
 Note: On GNU/Linux, unless udev is configured to change the file permissions for USB VID/PID 0483:df11 then the final command must be run as root.
