@@ -17,6 +17,8 @@ This is a short reference to some of the relevant datasheets, specs and useful d
 * [RM0090: Reference manual: STM32F405xx, STM32F407xx, STM32F415xx and STM32F417xx advanced ARM-based 32-bit MCUs](http://www.st.com/internet/com/TECHNICAL_RESOURCES/TECHNICAL_LITERATURE/REFERENCE_MANUAL/DM00031020.pdf) (PDF)
 * [RM0041: Reference manual: STM32F100xx advanced ARM-based 32-bit MCUs](http://www.st.com/internet/com/TECHNICAL_RESOURCES/TECHNICAL_LITERATURE/REFERENCE_MANUAL/CD00246267.pdf) (PDF)
 * [RM0038: Reference manual: STM32L151xx and STM32L152xx advanced ARM-based 32-bit MCUs](http://www.st.com/internet/com/TECHNICAL_RESOURCES/TECHNICAL_LITERATURE/REFERENCE_MANUAL/CD00240193.pdf) (PDF)
+* [RM0385: Reference manual: STM32F75xxx and STM32F74xxx advanced ARM-based 32-bit MCUs]
+(http://www.st.com/internet/com/TECHNICAL_RESOURCES/TECHNICAL_LITERATURE/REFERENCE_MANUAL/dm00124865.pdf) (PDF)
 
 # Others #
 
