@@ -13,6 +13,10 @@ https://github.com/daniel-thompson/multistomp
 
 Author: [Daniel Thompson](http://redfelineninja.org.uk/daniel/)
 
+## Sokoban on F429 discovery
+Demostrates a _lot_ of the functionality of the f429 and lots of libopencm3 too!
+https://github.com/mastemmer/stm32f429discovery_sokoban
+
 # Bootloaders, programmers and development tools #
 
 ## Black Magic Probe ##
