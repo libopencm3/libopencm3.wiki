@@ -1,6 +1,6 @@
 The **libopencm3** project (previously known as **libopenstm32**) aims to create a free/libre/open-source (LGPL v3, or later) firmware library for various ARM Cortex-M0(+)/M3/M4 microcontrollers, including ST STM32, Ti Tiva and Stellaris, NXP LPC 11xx, 13xx, 15xx, 17xx parts, Atmel SAM3, Energy Micro EFM32 and others.
 
-#Development#
+## Development
 
 * [[Downloads]]
 * [[Status]]
@@ -13,7 +13,7 @@ The **libopencm3** project (previously known as **libopenstm32**) aims to create
 * [[Licensing]]
 * [[Development project discussions]]
 
-#Getting In Touch#
+## Getting In Touch
 
 * Mailing lists: [libopencm3-devel](https://lists.sourceforge.net/lists/listinfo/libopencm3-devel) ([archive](http://sourceforge.net/mailarchive/forum.php?forum_name=libopencm3-devel) [gmane archive](http://dir.gmane.org/gmane.comp.lib.libopencm3)), [libopencm3-commits](https://lists.sourceforge.net/lists/listinfo/libopencm3-commits) ([archive](http://sourceforge.net/mailarchive/forum.php?forum_name=libopencm3-commits))
 * Gitter Chat: [libopencm3 discuss](https://gitter.im/libopencm3/discuss)
@@ -22,7 +22,7 @@ The **libopencm3** project (previously known as **libopenstm32**) aims to create
 * Issue Tracker: [GitHub Issues](https://github.com/libopencm3/libopencm3/issues?state=open)
 * Sites: [SF](http://sourceforge.net/projects/libopencm3/), [Fm](http://freshmeat.net/projects/libopencm3), [ohloh](https://www.ohloh.net/p/libopencm3), [del.icio.us](http://delicious.com/url/5c249544b500116491b0c9d56cf1e7da)
 
-#News#
+## News
 * 2015/10/xx: Initial STM32L4 and STM32F7 support
 * 2015/09/xx: USB layer overhauls
 * 2014/10/15: Initial VF6xx support
