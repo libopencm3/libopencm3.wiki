@@ -7,6 +7,7 @@ Each check consists of successfull Build, Flash to the hardware and test of func
 ## STM32F0 ##
 
 [//]: # (BEGIN UPDATE -- this comment was taken over from the mediawiki content, it was placed after the header but I don't think markdown supports having comments inside tables ~ Esden)
+
 | Example                           | Example version | Library version | Who       | Date                 | Status | 
 | --------------------------------- | --------------- | --------------- | --------- | -------------------- | ------ |
 | ./stm32f0-discovery/adc           | 2700c82e61      | bfc65271c0      | BuFran    | 2014-01-03 09:27 GMT | ![Pass](http://placehold.it/15/c5f015/000000?text=+) Pass |
@@ -15,11 +16,13 @@ Each check consists of successfull Build, Flash to the hardware and test of func
 | ./stm32f0-discovery/systick_blink | 2700c82e61      | bfc65271c0      | BuFran    | 2014-01-03 09:27 GMT | ![Pass](http://placehold.it/15/c5f015/000000?text=+) Pass |
 | ./stm32f0-discovery/usart         | 2700c82e61      | bfc65271c0      | BuFran    | 2014-01-03 09:27 GMT | ![Pass](http://placehold.it/15/c5f015/000000?text=+) Pass |
 | ./stm32f0-discovery/usart_stdio   | 2700c82e61      | bfc65271c0      | BuFran    | 2014-01-03 09:27 GMT | ![Pass](http://placehold.it/15/c5f015/000000?text=+) Pass |
+
 [//]: # (END UPDATE)
 
 ## STM32F1 ##
 
 [//]: # (BEGIN UPDATE)
+
 | Example                           | Example version | Library version | Who       | Date                 | Status | 
 | --------------------------------- | --------------- | --------------- | --------- | -------------------- | ------ |
 | ./lisa-m-1/can                    | &mdash;         | &mdash;         | &mdash;   | &mdash;              | &mdash;|
@@ -100,21 +103,25 @@ Each check consists of successfull Build, Flash to the hardware and test of func
 | ./waveshare-open103r/joystick | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
 | ./waveshare-open103r/miniblink | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
 | ./waveshare-open103r/usbserial | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+
 [//]: # (END UPDATE)
 
 ## STM32F2 ##
 
 [//]: # (BEGIN UPDATE)
+
 | Example                           | Example version | Library version | Who       | Date                 | Status | 
 | --------------------------------- | --------------- | --------------- | --------- | -------------------- | ------ |
 | ./jobygps/miniblink | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
 | ./jobygps/spi_test | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
 | ./jobygps/usart_printf | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+
 [//]: # (END UPDATE)
 
 ## STM32F3 ##
 
 [//]: # (BEGIN UPDATE)
+
 | Example                           | Example version | Library version | Who       | Date                 | Status | 
 | --------------------------------- | --------------- | --------------- | --------- | -------------------- | ------ |
 | ./stm32f3-discovery/adc | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
@@ -124,11 +131,13 @@ Each check consists of successfull Build, Flash to the hardware and test of func
 | ./stm32f3-discovery/miniblink | 2700c82e61 | bfc65271c0 | BuFran | 2014-01-03 17:49 GMT | ![Pass](http://placehold.it/15/c5f015/000000?text=+) Pass |
 | ./stm32f3-discovery/spi | 2700c82e61 | bfc65271c0 | BuFran | 2014-01-03 17:50 GMT | ![Pass](http://placehold.it/15/c5f015/000000?text=+) Pass |
 | ./stm32f3-discovery/usb_cdcacm | 2700c82e61 | bfc65271c0 | BuFran | 2014-01-03 17:51 GMT | ![Pass](http://placehold.it/15/c5f015/000000?text=+) Pass |
+
 [//]: # (END UPDATE)
 
 ## STM32F4 ##
 
 [//]: # (BEGIN UPDATE)
+
 | Example                           | Example version | Library version | Who       | Date                 | Status | 
 | --------------------------------- | --------------- | --------------- | --------- | -------------------- | ------ |
 | ./other/crypto-basic | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
@@ -141,17 +150,20 @@ Each check consists of successfull Build, Flash to the hardware and test of func
 | ./stm32f4-discovery/usart | 2700c82e61 | bfc65271c0 | BuFran | 2014-01-03 11:33 GMT | ![Pass](http://placehold.it/15/c5f015/000000?text=+) Pass |
 | ./stm32f4-discovery/usart_irq | 2700c82e61 | bfc65271c0 | BuFran | 2014-01-03 11:33 GMT | ![Pass](http://placehold.it/15/c5f015/000000?text=+) Pass |
 | ./stm32f4-discovery/usb_cdcacm | 2700c82e61 | bfc65271c0 | BuFran | 2014-01-03 11:33 GMT | ![Pass](http://placehold.it/15/c5f015/000000?text=+) Pass |
+
 [//]: # (END UPDATE)
 
 ## STM32L1 ##
 
 [//]: # (BEGIN UPDATE)
+
 | Example                           | Example version | Library version | Who       | Date                 | Status | 
 | --------------------------------- | --------------- | --------------- | --------- | -------------------- | ------ |
 | ./stm32l-discovery/button-irq-printf | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
 | ./stm32l-discovery/button-irq-printf-lowpower | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
 | ./stm32l-discovery/miniblink | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
 | ./stm32l-discovery/usart | &mdash; | &mdash; | &mdash; | &mdash; | &mdash; |
+
 [//]: # (END UPDATE)
 
 == Luminary Micro ==
