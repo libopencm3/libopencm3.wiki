@@ -99,7 +99,11 @@ Authors: [The Paparazzi UAV team](https://wiki.paparazziuav.org/wiki/Developers)
 ## Rastello juggling club ##
 [Rastello](https://hackaday.io/project/10764-rastello-club) is an interactive juggling club, with a 9axis IMU and some LEDs.
 
-
 https://hackaday.io/project/10764-rastello-club
 
 Author: [Laurent B](https://hackaday.io/hacker/118873)
+
+## Micromouse - Bulebule ##
+https://github.com/Bulebots/bulebule
+
+demo video: https://www.youtube.com/watch?v=j0-PeUmbjP0
