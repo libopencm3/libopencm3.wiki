@@ -12,7 +12,7 @@ This is a short reference to some of the relevant datasheets, specs and useful d
 # STM32 #
 
 * [RM0008: Reference manual: STM32F101xx, STM32F102xx, STM32F103xx, STM32F105xx and STM32F107xx advanced ARM-based 32-bit MCUs](http://www.st.com/internet/com/TECHNICAL_RESOURCES/TECHNICAL_LITERATURE/REFERENCE_MANUAL/CD00171190.pdf) (PDF)
-* [The Insider's Guide to the STM32 Microcontroller](http://www.hitex.com/fileadmin/pdf/insiders-guides/stm32/isg-stm32-v18d-scr.pdf) (PDF) - a very accessible introduction to the STM32F1-series
+* [The Insider's Guide to the STM32 Microcontroller](https://www.hitex.com/fileadmin/documents/tools/dev_tools/dt_protected/insiders-guides/stm32/isg-stm32-v18d-scr.pdf) (PDF) - a very accessible introduction to the STM32F1-series
 * [RM0033: Reference manual: STM32F205xx, STM32F207xx, STM32F215xx and STM32F217xx advanced ARM-based 32-bit MCUs](http://www.st.com/internet/com/TECHNICAL_RESOURCES/TECHNICAL_LITERATURE/REFERENCE_MANUAL/CD00225773.pdf) (PDF)
 * [RM0090: Reference manual: STM32F405xx, STM32F407xx, STM32F415xx and STM32F417xx advanced ARM-based 32-bit MCUs](http://www.st.com/internet/com/TECHNICAL_RESOURCES/TECHNICAL_LITERATURE/REFERENCE_MANUAL/DM00031020.pdf) (PDF)
 * [RM0041: Reference manual: STM32F100xx advanced ARM-based 32-bit MCUs](http://www.st.com/internet/com/TECHNICAL_RESOURCES/TECHNICAL_LITERATURE/REFERENCE_MANUAL/CD00246267.pdf) (PDF)
