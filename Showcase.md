@@ -53,6 +53,26 @@ https://github.com/libopencm3/libopencm3-examples/blob/master/examples/stm32/f1/
 
 Author: Gareth McMullin/[Black Sphere Technologies](http://www.blacksphere.co.nz)
 
+## USB DFU 1.1
+
+[USB DFU 1.1](https://www.usb.org/sites/default/files/DFU_1.1.pdf) compliant bootloader for the ["Black Pill"](https://github.com/WeActTC/MiniF4-STM32F4x1) board: https://github.com/fornellas/3dpkbd2/tree/master/bootloader.
+
+The bootloader itself can be programmed with [dfu-utul](http://dfu-util.sourceforge.net/) using the ROM's DFU bootloader (press BOOT0 + RST, resease RST, release BOOT0), see the [Makefile](https://github.com/fornellas/3dpkbd2/blob/530927c53849130c3a5dd68ebd40ae633d873dd8/bootloader/Makefile#L17-L19).
+
+Once bootloader is programmed:
+
+- Power on, jumps to main firmware living at Sector 0.
+- On reset, bootloader code runs, allowing firmware programming with dfu-util, see [Makefile](https://github.com/fornellas/3dpkbd2/blob/530927c53849130c3a5dd68ebd40ae633d873dd8/keyboard/Makefile#L9-L11).
+
+Main firmware must use a custom ld script which points to Sector 1 address, see [Makefile](https://github.com/fornellas/3dpkbd2/blob/530927c53849130c3a5dd68ebd40ae633d873dd8/common.mk#L68-L71).
+
+This bootloader addresses some shortcommings of the ROM bootloader:
+
+- Unstable behavior: enumaration will often fail on host operating system.
+- Non compliant DFU implementation: programming works with any DFU programmer, not tied to STM extensions.
+- Allows entering the bootloader with a single button press.
+- Allows dring an OLED display with programming status information.
+
 # Communications #
 
 ## hackrf - Open-source SDR platform ##
