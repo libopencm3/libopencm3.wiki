@@ -1,3 +1,14 @@
+# Release roadmap #
+## "now" (2020q3)
+* Tag the current state as a named version (v0.8.0) given how little has been getting merged and that it, well, is stable for existing parts.
+* Drop all existing deprecated that's more than 2 years old
+* stabilze the jenkins usb regression tests
+
+## Next (2020q4)
+* Merge as much as possible/everything in an attempt to catch up again.  There _will_ be regressions.  Make new APIs, provide backwards compat as second class wrappers, but do _try_ and make sure old code doesn't completely break.
+* try and keep an ABI/API comparison page ala https://abi-laboratory.pro/index.php?view=abi-tracker
+
+
 # Release status #
 
 We need finish those things before we make release:
