@@ -13,6 +13,7 @@ If you want to add yourself to this list, or move yourself to a different list, 
 * brabo
 * daniellinux
 * esden
+* hansfbaier
 
 == Against adding a linking exception ==
 * kuldeepdhaka
