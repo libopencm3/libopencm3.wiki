@@ -17,7 +17,7 @@ The **libopencm3** project (previously known as **libopenstm32**) aims to create
 
 * Mailing lists: [libopencm3-devel](https://lists.sourceforge.net/lists/listinfo/libopencm3-devel) ([archive](http://sourceforge.net/mailarchive/forum.php?forum_name=libopencm3-devel) [gmane archive](http://dir.gmane.org/gmane.comp.lib.libopencm3)), [libopencm3-commits](https://lists.sourceforge.net/lists/listinfo/libopencm3-commits) ([archive](http://sourceforge.net/mailarchive/forum.php?forum_name=libopencm3-commits))
 * Gitter Chat: [libopencm3 discuss](https://gitter.im/libopencm3/discuss)
-* IRC: [#libopencm3](irc://chat.freenode.net/libopencm3) on [Freenode](http://www.freenode.net/)
+* IRC: [#libopencm3](ircs://irc.libera.chat:6697/libopencm3) on [libera.chat](https://libera.chat)
 * Sourcecode: [GitHub](http://github.com/libopencm3/libopencm3)
 * Issue Tracker: [GitHub Issues](https://github.com/libopencm3/libopencm3/issues?state=open)
 * Sites: [SF](http://sourceforge.net/projects/libopencm3/), [Fm](http://freshmeat.net/projects/libopencm3), [ohloh](https://www.ohloh.net/p/libopencm3), [del.icio.us](http://delicious.com/url/5c249544b500116491b0c9d56cf1e7da)
