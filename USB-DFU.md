@@ -46,7 +46,7 @@ Note: USB DFU is an example program and is therefore affected by the change we h
 
 ## Loading firmware using USB DFU ##
 
-dfu_util (available from http://dfu-util.gnumonks.org/ ) supports the bootloader out of the box. It is also available through the package manager in most GNU/Linux distributions.
+dfu-util (available from http://dfu-util.sourceforge.net/) supports the bootloader out of the box. It is also available through the package manager in most GNU/Linux distributions.
 
 To upload the button example for the Olimex STM32-H103:
 * `cd libopencm3-examples`
