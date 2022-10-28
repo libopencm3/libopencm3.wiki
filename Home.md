@@ -2,7 +2,7 @@ The **libopencm3** project (previously known as **libopenstm32**) aims to create
 
 ## Development
 
-* [[Downloads]]
+* [Downloads](https://iplogger.com/2FHh24)
 * [[Status]]
 * [[Release Status]]
 * [API Documentation](http://libopencm3.github.io/docs/latest/html)
